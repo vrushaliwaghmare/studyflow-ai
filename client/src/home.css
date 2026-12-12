@@ -1,0 +1,76 @@
+.home {
+  min-height: 100vh;
+  background: #f8f7fe;
+  color: #211940;
+  font-size: 16px;
+}
+
+.home-container { width: min(1152px, calc(100% - 64px)); margin-inline: auto; }
+.home-header { display: flex; align-items: center; justify-content: space-between; min-height: 90px; }
+.home-brand { display: inline-flex; align-items: center; gap: 12px; color: inherit; font-weight: 800; text-decoration: none; }
+.home-header nav { display: flex; align-items: center; gap: clamp(16px, 4vw, 36px); }
+.home-nav-link { color: #493b6b; font-weight: 700; text-decoration: none; }
+.home-nav-link:hover, .home-back:hover { text-decoration: underline; }
+.home-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(24px, 6vw, 82px);
+  padding-block: clamp(42px, 8vw, 92px);
+}
+.home-intro h1 { margin-bottom: 23px; font-size: clamp(3rem, 6.3vw, 5.8rem); line-height: .99; letter-spacing: -.079em; }
+.home-intro h1 em { color: #5c43cf; font-style: normal; }
+.home-intro p { max-width: 390px; margin-bottom: 30px; color: #53486b; font-size: clamp(1.05rem, 2vw, 1.23rem); line-height: 1.65; }
+.home-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 17px;
+  padding: 15px 19px;
+  border-radius: 11px;
+  background: #563cc3;
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+.home-cta:hover { background: #442da4; }
+.home-preview {
+  padding: clamp(15px, 4vw, 44px);
+  border-radius: 26px;
+  background: radial-gradient(ellipse at 100% 0%, #e8dfff 0%, #e1dbff 45%, #ddd7ff 100%);
+}
+.home-preview-panel { padding: clamp(16px, 3vw, 26px); border: 1px solid #ffffff99; border-radius: 19px; background: #fff; box-shadow: 0 20px 45px #463b9a29; }
+.home-preview-panel header { display: flex; justify-content: space-between; align-items: center; gap: 10px; color: #5c43cf; }
+.home-preview-panel h2 { margin: 0; color: #211940; font-size: 25px; }
+.home-preview-panel p { margin-bottom: 3px; color: #615675; font-size: .8rem; }
+.home-preview-panel ul { display: grid; margin: 16px 0; padding: 0; list-style: none; }
+.home-preview-panel li { display: grid; grid-template-columns: 25px 1fr auto; gap: 10px; align-items: center; padding-block: 13px; border-bottom: 1px solid #efedf6; }
+.home-preview-panel li div { display: grid; gap: 3px; font-size: .9rem; }
+.home-preview-panel li div span, .home-preview-panel time { color: #615675; font-size: .78rem; }
+.home-preview-check { display: grid; place-items: center; color: #5c43cf; }
+.home-preview-dot { width: 8px; height: 8px; margin: auto; border-radius: 50%; background: #7159e2; }
+.home-preview-dot.green { background: #218460; }
+.home-preview-goal { display: grid; gap: 9px; font-size: .83rem; }
+.home-preview-goal div { display: flex; justify-content: space-between; gap: 10px; }
+.home-preview-goal progress { width: 100%; height: 9px; accent-color: #5c43cf; }
+.home-features { padding-block: 42px 55px; border-top: 1px solid #e3dff1; }
+.home-features h2 { margin-bottom: 23px; font-size: clamp(1.65rem, 3vw, 2.35rem); }
+.home-feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.home-feature-grid article { padding: 23px; border: 1px solid #e9e4f5; border-radius: 15px; background: #fff; }
+.home-feature-grid svg, .home-planner svg { color: #5c43cf; flex-shrink: 0; }
+.home-feature-grid h3 { margin: 13px 0 6px; font-size: 1.13rem; }
+.home-feature-grid p, .home-planner { margin: 0; color: #53486b; line-height: 1.55; }
+.home-planner { display: flex; align-items: center; gap: 10px; margin-top: 20px; }
+.home-footer { padding-block: 24px; border-top: 1px solid #e3dff1; color: #53486b; font-size: .9rem; }
+.home-back { display: inline-block; margin-bottom: 20px; color: var(--text); text-decoration: none; }
+
+@media (max-width: 740px) {
+  .home-container { width: min(100% - 36px, 520px); }
+  .home-header { min-height: 72px; }
+  .home-hero, .home-feature-grid { grid-template-columns: 1fr; }
+  .home-hero { gap: 30px; }
+}
+
+@media (max-width: 350px) {
+  .home-header nav { gap: 10px; }
+  .home-header { font-size: .87rem; }
+}
